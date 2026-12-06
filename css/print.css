@@ -1,0 +1,15 @@
+@page{size:A4;margin:12mm}
+html,body{background:white;color:#162d1c;margin:0;font-size:10pt}
+body>:not(#print-sheet){display:none!important}
+#print-sheet{display:block!important}
+#print-sheet header{border-bottom:2px solid #4f773b;padding-bottom:2mm;margin-bottom:3mm}
+#print-sheet h1{font-size:22pt;line-height:1.2}
+#print-sheet h2{font-size:14pt;margin-top:3mm}
+#print-sheet p{margin:1mm 0}
+#print-sheet ol{margin:1mm 0;columns:2;padding-inline-start:6mm}
+#print-sheet .print-pots{display:flex;justify-content:center;gap:8mm;text-align:center}
+#print-sheet svg{width:25mm;height:22mm;display:block;margin:auto}
+#print-sheet table{font-size:9pt;margin-top:2mm;break-inside:auto}
+#print-sheet tr{break-inside:avoid}
+#print-sheet th,#print-sheet td{padding:1mm 2mm;border:1px solid #aebfa2}
+#print-sheet thead{display:table-header-group}

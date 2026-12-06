@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="مشروع استقصاء علمي تفاعلي حول أثر بقايا الطعام في نمو النباتات.">
+<meta name="theme-color" content="#183e2b">
+<title>من بقايا الطعام إلى الحياة | مشروع العلوم</title>
+<link rel="icon" href="./assets/images/sprout.svg">
+<link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="./css/print.css" media="print">
+<script type="importmap">{"imports":{"three":"./assets/vendor/three.module.js"}}</script>
+<script defer src="./assets/vendor/gsap.min.js"></script>
+<script defer src="./assets/vendor/chart.umd.js"></script>
+<script type="module" src="./js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">انتقلي إلى المحتوى</a>
+<header class="top">
+  <a class="brand" href="#home"><span class="brand-mark"><img src="./assets/images/sprout.svg" alt=""></span><span>من بقايا الطعام إلى الحياة<small>مشروع العلوم</small></span></a>
+  <nav aria-label="أقسام المشروع"><a href="#question">الاستقصاء</a><a href="#lab">المختبر</a><a href="#results">النتائج</a><a href="#quiz">اللعبة</a></nav>
+  <div class="top-actions"><button class="icon-btn" id="sound" aria-label="الصوت" aria-pressed="false" title="الصوت">♫</button><button class="icon-btn" id="profile-open" aria-label="بيانات العرض" title="بيانات العرض">⚙</button><button class="btn primary" id="present-open">بدء العرض العلمي <span aria-hidden="true">▷</span></button></div>
+</header>
+<main id="main">
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="project-kicker">مشروع العلوم</p>
+      <h1 id="hero-title">من بقايا الطعام<br><em>إلى الحياة</em></h1>
+      <p class="hero-subtitle">أثر بقايا الطعام في نمو النباتات</p>
+      <p>إصيصان متشابهان وبذور صغيرة. ماذا سيحدث إذا أضفنا بقايا الطعام إلى تربة أحدهما؟</p>
+      <div class="credits hero-credits" data-profile hidden></div>
+      <div class="hero-actions"><a class="btn primary" href="#lab">🌱 ابدئي التجربة</a><a class="btn light" href="#question">ما سؤالنا؟</a></div>
+    </div>
+    <div class="hero-art glasshouse"><div id="hero-world" class="world"><span class="load-state">تُجهّز الدفيئة…</span></div><span class="butterfly b1" aria-hidden="true">🦋</span><span class="butterfly b2" aria-hidden="true">🦋</span><div class="hero-caption"><span>🌱 تربة عادية</span><span>♻ تربة مع بقايا الطعام</span></div></div>
+  </section>
+  <div class="journey-wrap"><nav class="journey" aria-label="رحلة الاستقصاء"><a href="#question">❔ السؤال</a><a href="#hypothesis">💡 الفرضية</a><a href="#tools">🧪 الأدوات</a><a href="#lab">🌿 المختبر</a><a href="#fair">⚖️ التجربة العادلة</a><a href="#results">📊 النتائج</a><a href="#conclusion">✦ الخلاصة</a><a href="#quiz">🎮 اللعبة</a><button type="button" data-print>⎙ طباعة مشروعي</button></nav></div>
+
+  <section class="section" id="question">
+    <div class="section-head"><span class="eyebrow">نبدأ بسؤال</span><h2>سؤال الاستقصاء العلمي</h2></div>
+    <div class="two-col">
+      <article class="card question-card"><div class="food-motion" aria-hidden="true"><span>🍌</span><span>🥚</span><span>🌱</span></div><h3>هل تساعد بقايا الطعام على تسريع أو تحسين نمو النباتات؟</h3><p>سنزرع البذور في إصيصين ونراقب نموهما مع مرور الوقت.</p></article>
+      <article class="card hypothesis" id="hypothesis"><span class="round" aria-hidden="true">💡</span><h3>فرضيتي</h3><p>أتوقع أن النبات المزروع في تربة تحتوي على بقايا الطعام سينمو بصورة أفضل من النبات المزروع في تربة عادية.</p><small>الفرضية توقع نختبره بالتجربة.</small></article>
+    </div>
+  </section>
+  <section class="section" id="tools">
+    <div class="section-head"><span class="eyebrow">طاولة التجهيز</span><h2>أدوات التجربة</h2><p>اضغطي على أداة لتعرفي دورها، أو اسحبيها إلى حقيبة المختبر.</p></div>
+    <div class="card tool-bench"><div class="tool-grid" id="tool-grid"></div><div class="tool-detail"><div id="tool-model" aria-hidden="true"></div><div><strong id="tool-name"></strong><p id="tool-info" aria-live="polite"></p></div></div><div class="drop-basket" id="tool-drop"><span aria-hidden="true">🧺</span><div><strong>حقيبة المختبر</strong><p id="tools-packed" aria-live="polite">جاهزة للأدوات</p></div><button class="btn light" id="pack-tool">أضيفي الأداة</button></div></div>
+  </section>
+  <section class="lab-section" id="lab">
+    <div class="section lab-inner">
+      <div class="section-head"><span class="eyebrow"><span aria-hidden="true">✦</span> داخل الدفيئة</span><h2>المختبر الافتراضي</h2><p>اضغطي على الزر الأخضر، وراقبي الإصيصين.</p></div>
+      <div class="lab-grid">
+        <div class="lab-main">
+          <div class="glasshouse lab-stage">
+            <div id="lab-world" class="world"><span class="load-state">يُجهّز المختبر…</span></div>
+            <div class="stage-top"><span class="week-badge" id="week-badge">بداية التجربة</span><div class="camera-options"><button class="stage-btn" type="button" id="rotate-left" aria-label="تدوير لليسار">↶</button><button class="stage-btn" type="button" id="rotate-right" aria-label="تدوير لليمين">↷</button><button class="stage-btn" type="button" id="zoom-in" aria-label="تقريب">＋</button><button class="stage-btn" type="button" id="zoom-out" aria-label="إبعاد">−</button><button class="stage-btn" type="button" id="reset-camera" aria-label="إعادة زاوية النظر">⌂</button></div></div>
+            <div class="pot-labels"><button id="pot-one" type="button"><strong>الإصيص الأول</strong><small>تربة عادية</small><span id="pot-one-stat"></span></button><button id="pot-two" type="button"><strong>الإصيص الثاني</strong><small>تربة مع بقايا الطعام</small><span id="pot-two-stat"></span></button></div>
+          </div>
+          <details class="lab-panel timeline" id="timeline"><summary>الأسابيع وأدوات المشاهدة</summary>
+            <div class="timeline-head"><strong>مرور الأسابيع</strong><div><button class="mini" id="cut" aria-pressed="false">إظهار الجذور</button><button class="mini" id="ruler" aria-pressed="false">المسطرة</button></div></div>
+            <label class="sr" for="week">الأسبوع</label><input type="range" id="week" min="0" max="7" value="0">
+            <div id="week-ticks" class="week-ticks"></div>
+            <div class="player"><button class="mini" id="play">▶ تشغيل</button><button class="mini" id="pause" disabled>Ⅱ إيقاف مؤقت</button><button class="mini" id="speed" aria-pressed="false">تسريع</button><button class="mini" id="next-week">الأسبوع التالي</button><button class="mini" id="reset-lab">إعادة التجربة</button></div>
+          </details>
+          <p class="fine lab-note" id="lab-hint">هذه محاكاة للتعلّم. قد تختلف نتيجة زراعتك.</p>
+        </div>
+        <aside class="lab-panel steps">
+          <div class="step-progress"><strong>خطوات التجربة</strong><span id="progress-text"></span></div><progress id="progress" value="0" max="8"></progress>
+          <div class="step-detail"><h3 id="stage-title" tabindex="-1"></h3><p id="stage-info"></p><div class="guided-actions"><button class="btn primary" id="guided-step" type="button"></button><button class="btn primary" id="advance-stage" type="button" hidden>التالي</button></div><p class="fine" id="stage-status" role="status"></p></div>
+          <details class="lab-details" id="lab-details"><summary>أدوات المختبر الإضافية</summary><ol id="stage-list"></ol><div id="stage-actions"></div></details>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="fair"><div class="section-head"><span class="eyebrow">نغيّر شيئًا واحدًا</span><h2>كيف نجعل تجربتنا عادلة؟</h2><p>نفعل الشيء نفسه للنباتين، ونضيف بقايا الطعام إلى الإصيص الثاني فقط.</p></div><div class="fair-grid" id="fair-grid"></div></section>
+  <section class="section" id="results">
+    <div class="section-head"><span class="eyebrow">دفتر الملاحظات</span><h2>النتائج والمقارنة</h2><p>نلاحظ النباتين كل يوم، ونقيس الطول ونسجّل القياسات كل ثلاثة أيام.</p></div>
+    <div class="card results-card"><div class="results-head"><div class="segmented"><button id="sim-mode" aria-pressed="true">المحاكاة</button><button id="real-mode" aria-pressed="false">التجربة الفعلية</button></div><span id="result-caption" class="fine" role="status"></span></div>
+      <div class="table-wrap"><table><thead><tr><th scope="col">الملاحظة</th><th scope="col">الإصيص الأول</th><th scope="col">الإصيص الثاني</th></tr></thead><tbody id="comparison"></tbody></table></div>
+      <details class="observations" id="observations"><summary>جدول القياسات</summary><form id="measurement-form" hidden><div class="measurement-day"><label>يوم القياس <select id="day" name="day"></select></label></div><div class="measurement-fields" id="measure-fields"></div><button class="btn primary" type="submit">حفظ القياس</button><button class="btn light" id="delete-record" type="button" disabled>حذف قياس هذا اليوم</button><output id="record-status" aria-live="polite"></output></form><div class="table-wrap"><table id="record-table"></table></div></details>
+      <div class="chart-grid"><figure><figcaption>طول النبات مع مرور الوقت</figcaption><div><canvas id="height-chart" aria-label="رسم خطي لطول النبات" role="img"></canvas></div></figure><figure><figcaption>مقارنة عدد الأوراق</figcaption><div><canvas id="leaf-chart" aria-label="رسم أعمدة لعدد الأوراق" role="img"></canvas></div></figure></div>
+    </div>
+  </section>
+  <section class="section" id="conclusion"><div class="card conclusion"><div class="section-head"><span class="eyebrow">الخلاصة</span><h2 id="conclusion-title">ماذا اكتشفت؟</h2></div><p><strong>فكرة المشروع</strong> زرعنا بذورًا في إصيصين وأضفنا بقايا الطعام إلى تربة الإصيص الثاني.</p><p id="conclusion-evidence"></p><p id="conclusion-answer"></p><p class="eco">🌍 يمكننا الاستفادة من بقايا الطعام العضوية بدلًا من رميها، وتحويلها إلى سماد يساعد التربة ويحافظ على بيئتنا.</p><p class="fine">قد يساعد السماد الناضج النباتات على النمو. نحتاج إلى القياس لمعرفة أثر البقايا في تجربتنا. <a href="https://www.epa.gov/recycle/composting-home" rel="noopener noreferrer" target="_blank">مصدر عن السماد العضوي</a></p><label for="conclusion-edit"><strong>خلاصتي للتجربة الفعلية</strong></label><textarea id="conclusion-edit" rows="2" maxlength="600" placeholder="بعد القياس، اكتبي ما لاحظتِه وإجابتك عن السؤال."></textarea><p id="conclusion-save" class="fine" aria-live="polite"></p></div></section>
+  <section class="section" id="quiz"><div class="section-head"><span class="eyebrow">اللعبة العلمية</span><h2>هل أنتِ عالمة صغيرة؟</h2></div><div class="card quiz-card" id="quiz-content"></div></section>
+  <section class="closing glasshouse" id="closing"><div class="world" id="closing-world"></div><span class="butterfly b1" aria-hidden="true">🦋</span><span class="butterfly b2" aria-hidden="true">🦋</span><div class="closing-copy"><p>معًا نحافظ على بيئتنا ونزرع مستقبلًا أخضر</p><h2>شكرًا لحسن استماعكم</h2><div class="credits" data-profile hidden></div><a class="btn light" href="#lab">العودة إلى المختبر</a><button class="btn light" id="replay-presentation">إعادة العرض من البداية</button></div></section>
+</main>
+<footer><a href="#home">🌱 من بقايا الطعام إلى الحياة</a><button class="btn light" data-print>طباعة مشروعي</button></footer>
+<dialog id="profile-dialog"><form id="profile-form"><h2>بيانات العرض</h2><p>يمكنك إظهار الاسم والصف في العرض والطباعة على هذا الجهاز.</p><label>عمل الطالبة <input name="student" maxlength="80" autocomplete="off"></label><label>الصف <input name="classroom" maxlength="40" autocomplete="off"></label><label>إشراف معلمة العلوم <input name="teacher" maxlength="80" autocomplete="off"></label><label class="check"><input name="visible" type="checkbox"> إظهار بيانات العرض</label><label>استيراد ملف بيانات العرض <input id="profile-import" type="file" accept=".json,application/json"></label><p id="profile-feedback" class="fine" aria-live="polite"></p><div class="dialog-actions"><button class="btn primary" type="submit">حفظ</button><button class="btn light" type="button" data-close="profile-dialog">إغلاق</button></div></form></dialog>
+<dialog id="presentation" class="presentation"><div class="present-bar"><span id="slide-count"></span><button class="btn light" data-close="presentation">إنهاء العرض</button></div><div class="slide" id="slide" aria-live="polite"></div><div class="present-controls"><button class="btn light" id="prev-slide">السابق</button><button class="btn primary" id="next-slide">التالي</button></div></dialog>
+<section id="print-sheet" aria-label="نسخة الطباعة"></section>
+</body></html>
